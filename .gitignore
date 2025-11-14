@@ -881,6 +881,8 @@ venv.bak/
 # Data files
 *.csv
 *.json
+!package.json
+!tsconfig.json
 *.xml
 *.parquet
 data/
